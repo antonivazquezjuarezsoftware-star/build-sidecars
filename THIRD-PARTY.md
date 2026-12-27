@@ -5,7 +5,7 @@
 This repository redistributes unmodified binaries built by other projects, so
 that builds here stop depending on single-maintainer hosts serving mutable
 `latest` URLs. Nothing in this repository is compiled from source; the assets
-attached to release `vendor-2026-08-13` are byte-for-byte what the upstream
+attached to release `vendor-2026-12-27` are byte-for-byte what the upstream
 providers published, and every one of them is recorded below with the checksum
 consumers verify before installing it.
 
@@ -39,26 +39,26 @@ later. Source: <https://github.com/mpv-player/mpv>. Windows build scripts:
 
 yt-dlp is released into the public domain. Source: <https://github.com/yt-dlp/yt-dlp>.
 
-## Artifacts (`vendor-2026-08-13`)
+## Artifacts (`vendor-2026-12-27`)
 
 | Artifact | Platform | Version | License | Source | sha256 |
 | --- | --- | --- | --- | --- | --- |
 | `ffmpeg` | darwin-arm64 | 9.0.1 | GPL-3.0-or-later | [upstream](https://evermeet.cx/ffmpeg/getrelease/ffmpeg/zip) | `e27de05e3a9f9c75…` |
 | `ffmpeg` | darwin-x64 | 9.0.1 | GPL-3.0-or-later | [upstream](https://evermeet.cx/ffmpeg/getrelease/ffmpeg/zip) | `e27de05e3a9f9c75…` |
-| `ffmpeg` | linux-arm64 | master-20260812 | GPL-3.0-or-later | [upstream](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linuxarm64-gpl.tar.xz) | `4bf08b61de3c079a…` |
-| `ffmpeg` | linux-x64 | master-20260812 | GPL-3.0-or-later | [upstream](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz) | `5933fb8a40ee67de…` |
-| `ffmpeg` | win32-x64 | master-20260812 | GPL-3.0-or-later | [upstream](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip) | `ccae79419092ca4f…` |
+| `ffmpeg` | linux-arm64 | master-20261227 | GPL-3.0-or-later | [upstream](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linuxarm64-gpl.tar.xz) | `00ae889d998f6450…` |
+| `ffmpeg` | linux-x64 | master-20261227 | GPL-3.0-or-later | [upstream](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz) | `3fefc92e79ba5ff3…` |
+| `ffmpeg` | win32-x64 | master-20261227 | GPL-3.0-or-later | [upstream](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip) | `03f7ce3f2112c0d0…` |
 | `ffprobe` | darwin-arm64 | 9.0.1 | GPL-3.0-or-later | [upstream](https://evermeet.cx/ffmpeg/getrelease/ffprobe/zip) | `a1508faa028bfb8e…` |
 | `ffprobe` | darwin-x64 | 9.0.1 | GPL-3.0-or-later | [upstream](https://evermeet.cx/ffmpeg/getrelease/ffprobe/zip) | `a1508faa028bfb8e…` |
-| `ffprobe` | linux-arm64 | master-20260812 | GPL-3.0-or-later | [upstream](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linuxarm64-gpl.tar.xz) | `d1ec7dd089347747…` |
-| `ffprobe` | linux-x64 | master-20260812 | GPL-3.0-or-later | [upstream](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz) | `379425119de3f579…` |
-| `ffprobe` | win32-x64 | master-20260812 | GPL-3.0-or-later | [upstream](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip) | `ddbdff107174d4cc…` |
+| `ffprobe` | linux-arm64 | master-20261227 | GPL-3.0-or-later | [upstream](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linuxarm64-gpl.tar.xz) | `3b3d04fb94ec0fb0…` |
+| `ffprobe` | linux-x64 | master-20261227 | GPL-3.0-or-later | [upstream](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz) | `900471858ce262c4…` |
+| `ffprobe` | win32-x64 | master-20261227 | GPL-3.0-or-later | [upstream](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip) | `ba3e2bb790ad2d25…` |
 | `libmpv-2.dll` | win32-x64 | 20260813-gitf4d13e1c2c | LGPL-2.1-or-later | [upstream](https://github.com/shinchiro/mpv-winbuild-cmake/releases/download/20260813/mpv-dev-x86_64-20260813-git-f4d13e1c2c.7z) | `c079c7a52a1a62ab…` |
-| `yt-dlp` | darwin-arm64 | 2026.07.04 | Unlicense | [upstream](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_macos) | `498bd0dae17855c5…` |
-| `yt-dlp` | darwin-x64 | 2026.07.04 | Unlicense | [upstream](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_macos) | `498bd0dae17855c5…` |
-| `yt-dlp` | linux-arm64 | 2026.07.04 | Unlicense | [upstream](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux_aarch64) | `b6ce97646773070d…` |
-| `yt-dlp` | linux-x64 | 2026.07.04 | Unlicense | [upstream](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux) | `6bbb3d314cde4feb…` |
-| `yt-dlp` | win32-x64 | 2026.07.04 | Unlicense | [upstream](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe) | `52fe3c26dcf71fbd…` |
+| `yt-dlp` | darwin-arm64 | 2026.12.12 | Unlicense | [upstream](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_macos) | `1f5896e8d8f6a29c…` |
+| `yt-dlp` | darwin-x64 | 2026.12.12 | Unlicense | [upstream](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_macos) | `1f5896e8d8f6a29c…` |
+| `yt-dlp` | linux-arm64 | 2026.12.12 | Unlicense | [upstream](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux_aarch64) | `13bfe554bc33a4c4…` |
+| `yt-dlp` | linux-x64 | 2026.12.12 | Unlicense | [upstream](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux) | `57fb976d662123be…` |
+| `yt-dlp` | win32-x64 | 2026.12.12 | Unlicense | [upstream](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe) | `4ecf269cf8d492df…` |
 
 Full checksums, sizes and detected binary formats are in
 [`manifest.json`](manifest.json).

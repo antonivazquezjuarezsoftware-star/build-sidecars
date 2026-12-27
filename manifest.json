@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "tag": "vendor-2026-08-13",
-  "generatedAt": "2026-09-02T14:22:13.440Z",
+  "tag": "vendor-2026-12-27",
+  "generatedAt": "2026-12-27T22:31:01.612Z",
   "artifacts": [
     {
       "id": "ffmpeg",
@@ -47,10 +47,10 @@
       "id": "ffmpeg",
       "platform": "linux-arm64",
       "triple": "aarch64-unknown-linux-gnu",
-      "asset": "ffmpeg-master-20260812-linux-arm64",
-      "version": "master-20260812",
-      "sha256": "4bf08b61de3c079ae42729c11b685ead566744f2b5767af9a6c51b1f2b9e66f1",
-      "size": 108572864,
+      "asset": "ffmpeg-master-20261227-linux-arm64",
+      "version": "master-20261227",
+      "sha256": "00ae889d998f6450c7dfd5580510f9ffd20c1c190426800912f7b413c48a5e35",
+      "size": 138424304,
       "format": "elf",
       "detectedArch": "arm64",
       "matchesPlatform": true,
@@ -61,16 +61,16 @@
         "home-flix",
         "media-downloader"
       ],
-      "fetchedAt": "2026-08-13T01:19:11.345Z"
+      "fetchedAt": "2026-12-27T22:29:28.743Z"
     },
     {
       "id": "ffmpeg",
       "platform": "linux-x64",
       "triple": "x86_64-unknown-linux-gnu",
-      "asset": "ffmpeg-master-20260812-linux-x64",
-      "version": "master-20260812",
-      "sha256": "5933fb8a40ee67de4d51ae8c097b76baaaeaeacbd431a5799c42940af8bd1b6c",
-      "size": 146542728,
+      "asset": "ffmpeg-master-20261227-linux-x64",
+      "version": "master-20261227",
+      "sha256": "3fefc92e79ba5ff3fbfc1c7f4765c047ad5f9eddf1eb598081a02d796f5eb88a",
+      "size": 181873520,
       "format": "elf",
       "detectedArch": "x64",
       "matchesPlatform": true,
@@ -81,16 +81,16 @@
         "home-flix",
         "media-downloader"
       ],
-      "fetchedAt": "2026-08-13T01:18:57.147Z"
+      "fetchedAt": "2026-12-27T22:29:19.964Z"
     },
     {
       "id": "ffmpeg",
       "platform": "win32-x64",
       "triple": "x86_64-pc-windows-msvc",
-      "asset": "ffmpeg-master-20260812-win32-x64.exe",
-      "version": "master-20260812",
-      "sha256": "ccae79419092ca4f08d0430a3adc51081821023b66ee16f4fa9071ad3df7a72e",
-      "size": 145502208,
+      "asset": "ffmpeg-master-20261227-win32-x64.exe",
+      "version": "master-20261227",
+      "sha256": "03f7ce3f2112c0d05fcaf054c1fd76d853b1b4d9df8cc7b747963116c43e8c95",
+      "size": 174771712,
       "format": "pe",
       "detectedArch": "x64",
       "matchesPlatform": true,
@@ -101,7 +101,7 @@
         "home-flix",
         "media-downloader"
       ],
-      "fetchedAt": "2026-08-13T01:19:27.959Z"
+      "fetchedAt": "2026-12-27T22:29:49.394Z"
     },
     {
       "id": "ffprobe",
@@ -145,10 +145,10 @@
       "id": "ffprobe",
       "platform": "linux-arm64",
       "triple": "aarch64-unknown-linux-gnu",
-      "asset": "ffprobe-master-20260812-linux-arm64",
-      "version": "master-20260812",
-      "sha256": "d1ec7dd08934774739d56ff12fa6e581092ebac5f8195f47c6e8da771c132e25",
-      "size": 108376256,
+      "asset": "ffprobe-master-20261227-linux-arm64",
+      "version": "master-20261227",
+      "sha256": "3b3d04fb94ec0fb07e6140ae501fb7ddd435bc2d36df859d41700ef64019b429",
+      "size": 138227696,
       "format": "elf",
       "detectedArch": "arm64",
       "matchesPlatform": true,
@@ -158,16 +158,16 @@
       "consumers": [
         "home-flix"
       ],
-      "fetchedAt": "2026-08-13T01:20:05.995Z"
+      "fetchedAt": "2026-12-27T22:30:19.228Z"
     },
     {
       "id": "ffprobe",
       "platform": "linux-x64",
       "triple": "x86_64-unknown-linux-gnu",
-      "asset": "ffprobe-master-20260812-linux-x64",
-      "version": "master-20260812",
-      "sha256": "379425119de3f579d6ac9b95fa9f242bad57ea76e8e14324afabce6f4498dab2",
-      "size": 146325640,
+      "asset": "ffprobe-master-20261227-linux-x64",
+      "version": "master-20261227",
+      "sha256": "900471858ce262c4098c67e5ee9055ab6bf2220ad420cf381de4581cc7d2e6a5",
+      "size": 181627696,
       "format": "elf",
       "detectedArch": "x64",
       "matchesPlatform": true,
@@ -177,16 +177,16 @@
       "consumers": [
         "home-flix"
       ],
-      "fetchedAt": "2026-08-13T01:19:52.571Z"
+      "fetchedAt": "2026-12-27T22:30:10.575Z"
     },
     {
       "id": "ffprobe",
       "platform": "win32-x64",
       "triple": "x86_64-pc-windows-msvc",
-      "asset": "ffprobe-master-20260812-win32-x64.exe",
-      "version": "master-20260812",
-      "sha256": "ddbdff107174d4cc7717e1c397213b5fe20538047a89e1ff0077b658c725668a",
-      "size": 145291264,
+      "asset": "ffprobe-master-20261227-win32-x64.exe",
+      "version": "master-20261227",
+      "sha256": "ba3e2bb790ad2d25b13634a5c967b876fc9ddc10869b13e875be0324ac3e20cd",
+      "size": 174553600,
       "format": "pe",
       "detectedArch": "x64",
       "matchesPlatform": true,
@@ -196,7 +196,7 @@
       "consumers": [
         "home-flix"
       ],
-      "fetchedAt": "2026-08-13T01:20:24.822Z"
+      "fetchedAt": "2026-12-27T22:30:39.965Z"
     },
     {
       "id": "libmpv-2.dll",
@@ -221,10 +221,10 @@
       "id": "yt-dlp",
       "platform": "darwin-arm64",
       "triple": "aarch64-apple-darwin",
-      "asset": "yt-dlp-2026.07.04-darwin-arm64",
-      "version": "2026.07.04",
-      "sha256": "498bd0dae17855c599d371d68ec5bafc439a9d8640e838be25c765a9792f261b",
-      "size": 38256544,
+      "asset": "yt-dlp-2026.12.12-darwin-arm64",
+      "version": "2026.12.12",
+      "sha256": "1f5896e8d8f6a29c97ce1b9831923284cbe852d086a52b9d7286065e5bbed619",
+      "size": 37929376,
       "format": "macho-universal",
       "detectedArch": null,
       "matchesPlatform": true,
@@ -234,16 +234,16 @@
       "consumers": [
         "media-downloader"
       ],
-      "fetchedAt": "2026-08-13T01:20:28.261Z"
+      "fetchedAt": "2026-12-27T22:30:44.320Z"
     },
     {
       "id": "yt-dlp",
       "platform": "darwin-x64",
       "triple": "x86_64-apple-darwin",
-      "asset": "yt-dlp-2026.07.04-darwin-x64",
-      "version": "2026.07.04",
-      "sha256": "498bd0dae17855c599d371d68ec5bafc439a9d8640e838be25c765a9792f261b",
-      "size": 38256544,
+      "asset": "yt-dlp-2026.12.12-darwin-x64",
+      "version": "2026.12.12",
+      "sha256": "1f5896e8d8f6a29c97ce1b9831923284cbe852d086a52b9d7286065e5bbed619",
+      "size": 37929376,
       "format": "macho-universal",
       "detectedArch": null,
       "matchesPlatform": true,
@@ -253,16 +253,16 @@
       "consumers": [
         "media-downloader"
       ],
-      "fetchedAt": "2026-08-13T01:20:31.124Z"
+      "fetchedAt": "2026-12-27T22:30:47.873Z"
     },
     {
       "id": "yt-dlp",
       "platform": "linux-arm64",
       "triple": "aarch64-unknown-linux-gnu",
-      "asset": "yt-dlp-2026.07.04-linux-arm64",
-      "version": "2026.07.04",
-      "sha256": "b6ce97646773070d7a7ffd6bbbdcaecb47c48483909c54c915bf08a7a9b5e0b1",
-      "size": 39675904,
+      "asset": "yt-dlp-2026.12.12-linux-arm64",
+      "version": "2026.12.12",
+      "sha256": "13bfe554bc33a4c476a57f95484ddc3003a67d57381002ce2193005b84cbb81a",
+      "size": 40853744,
       "format": "elf",
       "detectedArch": "arm64",
       "matchesPlatform": true,
@@ -272,16 +272,16 @@
       "consumers": [
         "media-downloader"
       ],
-      "fetchedAt": "2026-08-13T01:20:37.156Z"
+      "fetchedAt": "2026-12-27T22:30:55.869Z"
     },
     {
       "id": "yt-dlp",
       "platform": "linux-x64",
       "triple": "x86_64-unknown-linux-gnu",
-      "asset": "yt-dlp-2026.07.04-linux-x64",
-      "version": "2026.07.04",
-      "sha256": "6bbb3d314cde4febe36e5fa1d55462e29c974f63444e707871834f6d8cc210ae",
-      "size": 39924536,
+      "asset": "yt-dlp-2026.12.12-linux-x64",
+      "version": "2026.12.12",
+      "sha256": "57fb976d662123be366065e364f0f4a8924007c2988c7b1ca3b309201333cc7a",
+      "size": 41443808,
       "format": "elf",
       "detectedArch": "x64",
       "matchesPlatform": true,
@@ -291,16 +291,16 @@
       "consumers": [
         "media-downloader"
       ],
-      "fetchedAt": "2026-08-13T01:20:34.106Z"
+      "fetchedAt": "2026-12-27T22:30:51.864Z"
     },
     {
       "id": "yt-dlp",
       "platform": "win32-x64",
       "triple": "x86_64-pc-windows-msvc",
-      "asset": "yt-dlp-2026.07.04-win32-x64.exe",
-      "version": "2026.07.04",
-      "sha256": "52fe3c26dcf71fbdc85b528589020bb0b8e383155cfa81b64dd447bbe35e24b8",
-      "size": 18226085,
+      "asset": "yt-dlp-2026.12.12-win32-x64.exe",
+      "version": "2026.12.12",
+      "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
+      "size": 23676803,
       "format": "pe",
       "detectedArch": "x64",
       "matchesPlatform": true,
@@ -310,7 +310,7 @@
       "consumers": [
         "media-downloader"
       ],
-      "fetchedAt": "2026-08-13T01:20:38.684Z"
+      "fetchedAt": "2026-12-27T22:30:58.309Z"
     }
   ]
 }
